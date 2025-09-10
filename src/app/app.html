@@ -1,0 +1,14 @@
+<div class="clima-container">
+  <h1 class="titulo">Clima Actual</h1>
+
+  <div class="buscador">
+    <input [(ngModel)]="ciudad" placeholder="Ingresa una ciudad" />
+    <button (click)="buscarClima()">Buscar</button>
+  </div>
+
+  <div class="card" *ngIf="datosClima">
+    <h2>{{ datosClima.name }}</h2>
+    <p class="temp">{{ datosClima.main.temp }} °C</p>
+    <p class="descripcion">{{ datosClima.weather[0].description }}</p>
+  </div>
+</div>

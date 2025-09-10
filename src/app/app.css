@@ -1,0 +1,92 @@
+
+.clima-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #e0f7fa, #ffffff);
+  font-family: 'Poppins', sans-serif;
+  padding: 2rem;
+}
+
+
+.titulo {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 1.5rem;
+}
+
+/* Buscador */
+.buscador {
+  display: flex;
+  gap: 0.8rem;
+  margin-bottom: 2rem;
+}
+
+.buscador input {
+  padding: 0.7rem 1rem;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  outline: none;
+  font-size: 1rem;
+  transition: 0.3s ease;
+  width: 220px;
+}
+
+.buscador input:focus {
+  border-color: #26c6da;
+  box-shadow: 0 0 6px rgba(38, 198, 218, 0.3);
+}
+
+.buscador button {
+  padding: 0.7rem 1.5rem;
+  border: none;
+  border-radius: 12px;
+  background-color: #26c6da;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.buscador button:hover {
+  background-color: #0097a7;
+}
+
+
+.card {
+  background: #fff;
+  padding: 1.5rem 2rem;
+  border-radius: 16px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.1);
+  text-align: center;
+  animation: fadeIn 0.5s ease-in-out;
+  max-width: 320px;
+}
+
+.card h2 {
+  margin-bottom: 0.8rem;
+  color: #222;
+}
+
+.temp {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #26c6da;
+  margin-bottom: 0.5rem;
+}
+
+.descripcion {
+  font-size: 1.1rem;
+  text-transform: capitalize;
+  color: #555;
+}
+
+/* Animación */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
